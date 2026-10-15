@@ -1,0 +1,22 @@
+--cpu Cortex-M3
+".\bai2_lcd\startup_stm32f103xb.o"
+".\bai2_lcd\main.o"
+".\bai2_lcd\stm32f1xx_it.o"
+".\bai2_lcd\stm32f1xx_hal_msp.o"
+".\bai2_lcd\stm32f1xx_hal_gpio_ex.o"
+".\bai2_lcd\stm32f1xx_hal.o"
+".\bai2_lcd\stm32f1xx_hal_rcc.o"
+".\bai2_lcd\stm32f1xx_hal_rcc_ex.o"
+".\bai2_lcd\stm32f1xx_hal_gpio.o"
+".\bai2_lcd\stm32f1xx_hal_dma.o"
+".\bai2_lcd\stm32f1xx_hal_cortex.o"
+".\bai2_lcd\stm32f1xx_hal_pwr.o"
+".\bai2_lcd\stm32f1xx_hal_flash.o"
+".\bai2_lcd\stm32f1xx_hal_flash_ex.o"
+".\bai2_lcd\stm32f1xx_hal_exti.o"
+".\bai2_lcd\system_stm32f1xx.o"
+".\bai2_lcd\lcd.o"
+--strict --scatter ".\Bai2_LCD\Bai2_LCD.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Bai2_LCD.map" -o .\Bai2_LCD\Bai2_LCD.axf

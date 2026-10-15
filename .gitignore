@@ -1,0 +1,10 @@
+# Keil C build outputs & temporary files
+/*.uvgui.*
+/*.uvoptx
+/Listings/
+/Objects/
+/*.bak
+/*.dep
+/*.lst
+/*.m51
+/*.rtf
