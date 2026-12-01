@@ -182,7 +182,9 @@ int main(void) {
 2. Mở project trong thư mục `MDK-ARM/` bằng **Keil uVision 5**.
 
 3. Nhấn **F7** (Build) để biên dịch mã nguồn.
+4. <img width="758" height="404" alt="image" src="https://github.com/user-attachments/assets/1181b509-2fe1-4a3f-b391-4c64b734da21" />
 
-4. Kết nối mạch nạp **ST-Link V2** vào chân `PA13 (SWDIO)` và `PA14 (SWCLK)` trên STM32F103C8T6.
 
-5. Nhấn **F8** (Download) để nạp code xuống vi điều khiển và nhấn nút Reset trên board.
+5. Kết nối mạch nạp **ST-Link V2** vào chân `PA13 (SWDIO)` và `PA14 (SWCLK)` trên STM32F103C8T6.
+
+6. Nhấn **F8** (Download) để nạp code xuống vi điều khiển và nhấn nút Reset trên board.
